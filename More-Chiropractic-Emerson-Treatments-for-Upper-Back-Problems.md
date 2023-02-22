@@ -31,10 +31,15 @@ Thoracic spine disorders, also known as thoracolumbar spine disorders, may be ca
 Our Location:
 
 **[Emerson Physical Therapy](https://emersonptnj.com/)**
+
 45 Emerson Plaza East #102, Emerson, NJ 07630
 
+
 Phone / Fax : (201) 523-9778
+
 E: **[info@emersonptnj.com](mailto:info@emersonptnj.com)**
 
+
 Monday-Friday 8:00 am - 8:00 pm
+
 Saturday Call In For Availability!
